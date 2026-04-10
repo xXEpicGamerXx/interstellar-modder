@@ -1,0 +1,13 @@
+[
+  "AlunaCrashHandlerDialogs.exe",
+  "AlunaNetFramework.dll",
+  "AlunaNETWrapper.dll",
+  "DecryptionWrapper.dll",
+  "IR.exe",
+  "IR.XmlSerializers.dll",
+  "IRGhostClient.exe",
+  "IRHelper.exe",
+  "IRLauncher.exe",
+  "PreviewTool.exe",
+  "TranslationTool.exe"
+]

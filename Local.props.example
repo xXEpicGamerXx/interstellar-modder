@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Path to the export created by IRModTool. -->
+    <InterstellarRiftExportRoot>../interstellar-rift-export</InterstellarRiftExportRoot>
+  </PropertyGroup>
+</Project>

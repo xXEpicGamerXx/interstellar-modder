@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="../../Local.props" Condition="Exists('../../Local.props')" />
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <Version>0.1.0</Version>
+    <InterstellarRiftExportRoot Condition="'$(InterstellarRiftExportRoot)' == ''">../../../interstellar-rift-export</InterstellarRiftExportRoot>
+  </PropertyGroup>
+
+  <Import Project="$(InterstellarRiftExportRoot)/InterstellarRift.References.props" />
+
+  <ItemGroup>
+    <PackageReference Include="HarmonyX" Version="2.16.1" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="System.IO.Compression.FileSystem" />
+  </ItemGroup>
+
+</Project>
